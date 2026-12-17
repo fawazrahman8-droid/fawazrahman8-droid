@@ -15,6 +15,9 @@ Computer Science (Big Data) student at the University of Wollongong in Dubai
 - **Stock & Costing System** - UAE manufacturer
 - **SERP Tracker** - UAE manufacturing company
 - **HR Management Portal** - Hospital & clinic group
+- **Billing Software** - 20+ retail stores
+- **Approval System** - Wholesale company
+- **Facial Recognition & Payment Software**
 
 *Client work is kept private. I'm happy to walk through it in a call.*
 
